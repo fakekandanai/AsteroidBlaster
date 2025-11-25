@@ -1,0 +1,23 @@
+{
+  "keymap": {
+    "up": 119,
+    "down": 115,
+    "left": 97,
+    "right": 100,
+    "fire": 32,
+    "activate": 1073742049,
+    "pause": 112,
+    "menu": 27
+  },
+  "audio": {
+    "music": 0.4,
+    "sfx": 0.7,
+    "music_mute": false,
+    "sfx_mute": false
+  },
+  "display": {
+    "high_contrast": false,
+    "colorblind": "none",
+    "ui_scale": "medium"
+  }
+}
